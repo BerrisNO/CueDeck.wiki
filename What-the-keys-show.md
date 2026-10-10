@@ -1,73 +1,44 @@
-CueDeck draws its keys from what grandMA3 reports, and tries to look like grandMA3's own pool cells and executors. This page explains how to read them.
+CueDeck draws its keys from what grandMA3 reports, and tries to look like grandMA3's own pool cells and executors.
+
+## Executor keys
+
+An executor on a key is drawn like the playback window in grandMA3.
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/executor-anatomy.png" width="742" alt="An executor key with its parts named">
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/executor-states.png" width="734" alt="Executor keys: running, off, a loaded cue, no Appearance, empty">
+
+- The cue list goes round: after the last cue comes the first. When a sequence is off, grandMA3 shows the last cue in the middle and cue 1 as the next — so does CueDeck.
+- **Loaded** means a cue has been loaded, with the Load command or by [holding a Fader dial in and turning](Dials#loading-a-cue). It runs on the next Go+.
 
 ## Pool keys
 
 Groups, presets, sequences, macros, Quickeys — anything a [Slot](Keys#slot) key shows.
 
-- **Number** top-left: the object's number (`5`, `2.4`).
-- **Square** top-right: green while the object is active — a sequence that runs, a Quickey whose function is pending. It also flashes green when you press the key, so you can see the press went through.
-- **Colour and picture**: the object's **Appearance** in grandMA3.
-- **Name**: from grandMA3. Rename it in the show and the key follows.
-- **A dark key with only a number**: that object does not exist in the show.
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/pool-key-anatomy.png" width="682" alt="A pool key with its parts named">
 
-grandMA3 keeps names unique within a pool by adding `#2`, `#3` — "Odd", "Odd#2". The keys hide that ending.
+- A **dark key with only a number**: that object does not exist in the show.
+- grandMA3 keeps names unique by adding `#2`, `#3`. The keys hide that ending.
 
-## Presets without an Appearance
+## Presets
 
-grandMA3 draws a preset in the pool window from what is stored in it. CueDeck reads the same content:
-
-| The preset holds | The key shows |
-| --- | --- |
-| A colour | A circle in that colour |
-| A dimmer level | A circle from black (0 %) to white (100 %) |
-| Several steps (a phaser) | One field in the circle per step |
-| Position, gobo, beam, focus … | The name only |
-
-A preset that has its own Appearance uses that instead.
-
-## Executor keys
-
-An executor on a key — from a Slot with a `Page …` source, or the X-key type of the [Object](Keys#object) action — is drawn like the playback window in grandMA3.
-
-![Executor keys and faders](https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/playbacks.png)
-
-- **Top:** the executor number, and the number of the object on it.
-- **Name** of the object.
-- **The cue list** — see below.
-- **Bottom:** the master level (`MST 100%`), and what a press does (`Go+`, `Flash`, `Toggle` …). The line is cyan for a speed master.
-- **Frame:** the object's Appearance colour — the colour itself while the sequence runs, a dimmed version when it is off. Without an Appearance: light grey while it runs, grey when off.
-- **An empty executor** shows its number only.
-
-On a deck with small keys the executor key is simplified: name, current cue, next cue, level and function. See [Stream Deck models](Stream-Deck-models).
-
-## The cue list
-
-On executor keys, and beside the knob of a [Fader](Dials#fader):
-
-- Three lines: the cue **before**, the cue the sequence **stands on**, and the cue that **comes next**.
-- The middle line is **blue** while the sequence runs.
-- When the sequence is **off**, the middle line is only framed. Like grandMA3, it then shows the last cue in the middle and cue 1 as the next.
-- The list goes round: after the last cue comes the first.
-
-## "Loaded"
-
-When a cue is loaded — with the Load command, or by holding a Fader dial in and turning — it is the cue that runs on the next Go+. The line for the next cue then shows that cue and blinks **Loaded** in red, as in grandMA3. It stops when the cue has been run.
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/preset-keys.png" width="734" alt="Preset keys: a colour, a dimmer level, several steps, a position, a preset with its own Appearance">
 
 ## Feature keys
 
-- **Amber:** the feature group selected in grandMA3.
-- **Dimmed:** the fixtures you have selected do not have that feature group.
-
-## Mode keys
-
-The square is lit on the mode that decides what the Slot keys show. A key with several pages shows where it is: `2 / 5`.
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/feature-keys.png" width="594" alt="Feature keys: selected, selected with page 1 of 2, not selected, dimmed">
 
 ## Dial tiles
 
-- **Gold ring:** a master, or a wheel that is scrolling a list.
-- **Cyan ring:** a speed master.
-- **Light grey ring:** a programmer encoder.
-- **Green ring:** a Parameter Wheel that is adjusting a value.
+The colour of the ring tells you what the dial is.
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/rings.png" width="858" alt="Ring colours: gold, cyan, light grey, green">
+
+## Small keys
+
+Decks with small keys get fewer lines and larger text. See [Stream Deck models](Stream-Deck-models).
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/key-sizes.png" width="708" alt="The same executor and group key on a large key and on a small key">
 
 ## Pictures from Appearances
 

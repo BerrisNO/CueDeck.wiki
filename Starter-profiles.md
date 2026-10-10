@@ -1,40 +1,61 @@
-CueDeck is made for building your own layout — every action is a building block. The starter profiles are a working example to begin from. Nothing in them is tied to a particular show: they show whatever is in the show that is open in grandMA3.
+Two ready-made profiles come with the download. Nothing in them is tied to a particular show: they show whatever is in the show that is open in grandMA3.
 
-## Importing
-
-Double-click the profile for your Stream Deck (`Profiles/CueDeck Plus.streamDeckProfile` or `Profiles/CueDeck 15.streamDeckProfile`). It is added as a **new** profile; your own profiles are not changed. Change it like any other profile, or delete it.
+**Importing:** double-click the profile for your Stream Deck (`Profiles/CueDeck Plus.streamDeckProfile` or `Profiles/CueDeck 15.streamDeckProfile`). It is added as a **new** profile; your own profiles are not changed.
 
 ## CueDeck Plus (Stream Deck +)
 
 Five pages. Swipe the touch strip to change page.
 
-| Page | Keys | Dials |
-| --- | --- | --- |
-| Encoder | The feature groups, and the Connection key | The attributes of the selected feature group. Press the feature key again for the next page; press a dial for the attribute's next function (Wheel Spin …). |
-| Playbacks | Executors 101–104 and 201–204 on page 1, drawn as grandMA3 draws them | The faders of 201–204. Hold a dial in and turn to pick a cue; release to load it. |
-| Sequences | Sequence 1–8. Press = Go+, long press = Off. | Cue Pickers for Sequence 1–3. Dial 4: hold in and turn to scroll to 9–16 … |
-| Groups | Group 1–8 | Attributes on dials 1–3. Dial 4: hold in and turn to scroll. |
-| Pools | Presets | Attributes on dials 1–3. Dial 4 picks the pool: Color, Position, Gobo, Beam, Dimmer. |
+### Encoder
 
-![The Playbacks page on a Stream Deck +](https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/playbacks.png)
+The feature groups on the keys, their attributes on the dials. Press a feature key again for its next page; press a dial for the attribute's next function.
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-plus-encoder.png" width="501" alt="The Encoder page">
+
+### Playbacks
+
+Executors 101–104 and 201–204 on page 1, and the faders of 201–204. Hold a dial in and turn to pick a cue.
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-plus-playbacks.png" width="501" alt="The Playbacks page">
+
+### Sequences
+
+Sequence 1–8: press = Go+, long press = Off. Cue Pickers for Sequence 1–3. Dial 4: hold in and turn to scroll to 9–16.
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-plus-sequences.png" width="501" alt="The Sequences page">
+
+### Groups
+
+Group 1–8, and attributes on dials 1–3. Dial 4: hold in and turn to scroll.
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-plus-groups.png" width="501" alt="The Groups page">
+
+### Pools
+
+Presets. Dial 4 picks the pool: Color, Position, Gobo, Beam, Dimmer.
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-plus-pools.png" width="501" alt="The Pools page">
 
 ## CueDeck 15 (15 keys)
 
-One page. The top row picks what the ten keys below show — **Playbacks**, **Sequences**, **Groups** or presets — and the square on the chosen key is lit. Press the preset key again for the next pool (Color, Position, Gobo, Beam, Dimmer). The last key in the row is the Connection key.
+One page. The top row picks what the ten keys below show. The last key in the row is the Connection key.
 
-![The 15-key profile in three modes](https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/modes.png)
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-15.png" width="800" alt="The 15-key profile in four modes">
 
 ## Starting on other numbers
 
-The numbers above are only where the profiles start.
+The numbers above are only where the profiles start. Each start number is written in **one** place:
 
-- **15-key profile:** open the settings of a key in the top row. Each line is `Name = first object`, for example `Playbacks = Page *.201` or `Sequences = Sequence 1`. Change the number and all ten keys follow.
-- **Stream Deck +, the pages with a page wheel on dial 4** (Sequences, Groups, Pools): the same line is in the settings of dial 4.
-- **Stream Deck +, the Playbacks page:** the first key of each row holds the start (`Page 1.101`, `Page 1.201`) and the keys after it count on. Change those two keys, and the target of each of the four fader dials.
+| Where | What to change |
+| --- | --- |
+| 15 keys | The settings of a key in the top row: `Playbacks = Page *.201`, `Sequences = Sequence 1` … |
+| Stream Deck +, pages with a Page Wheel on dial 4 | The same line, in the settings of dial 4. |
+| Stream Deck +, Playbacks | The first key of each row (`Page 1.101`, `Page 1.201`), and the target of each fader dial. |
 
-`Page *.201` means executor 201 on whichever page is active in grandMA3. `Page 1.201` pins it to page 1.
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/slot-range.png" width="719" alt="Start a range on the first Slot key, and the keys after it count on">
 
-The preset pools are numbered as in a new grandMA3 show: 1 Dimmer, 2 Position, 3 Gobo, 4 Color, 5 Beam. If your show has them elsewhere, change the lines — for example `Color = Preset 7.1`.
+- `Page *.201` is executor 201 on whichever page is active in grandMA3. `Page 1.201` pins it to page 1.
+- The preset pools are numbered as in a new grandMA3 show: 1 Dimmer, 2 Position, 3 Gobo, 4 Color, 5 Beam. Elsewhere in your show? Change the lines — `Color = Preset 7.1`.
 
 ## Building your own
 
