@@ -67,7 +67,13 @@ In grandMA3, times work on a **Temp** key. **Flash** uses no times.
 Select fixtures first — the tile says "None selected". The Encoder dials follow the feature group that is selected in grandMA3.
 
 **The feature group has more attributes than I have dials.**
-Press a dial for the next set. The tile shows `1/2`.
+Press the feature group's key again for the next page, or tap the touch strip. The key and the tiles show `1/2`.
+
+**How do I get to Wheel Spin, Wheel Shake and the other functions of a gobo wheel?**
+Press the dial. The tile shows `3/5` and the function's name. Turn to set it. See [Dials](Dials#attributes-with-several-functions).
+
+**I pressed the dial and nothing happened.**
+That attribute has one function. Pressing a dial steps through functions; pages are on the feature group's key and the touch strip.
 
 **Can a fader jump when I touch the dial?**
 No. A dial does nothing until it knows the level grandMA3 has.

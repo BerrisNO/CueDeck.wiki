@@ -17,9 +17,10 @@ A programmer encoder: it changes an attribute on the fixtures you have selected.
 | You do | It does |
 | --- | --- |
 | Turn | Changes the value. Turning fast goes faster. |
-| Press | The next set of attributes, when the feature group has more than you have dials (Gobo "1/2"). |
+| Press | The next function of this attribute, when it has more than one — see below. |
 | Hold in and turn | Fine adjust, one tenth. |
-| Tap the strip | The next set too. |
+| Tap the strip | The next page of attributes, when the feature group has more than you have dials (Gobo `1/2`). Pressing the feature group's own key again does the same. |
+| Long press on the strip | Back to the first page. |
 
 | Setting | What it does |
 | --- | --- |
@@ -27,9 +28,22 @@ A programmer encoder: it changes an attribute on the fixtures you have selected.
 | Name | Leave empty to show the attribute's name. |
 | Per click | Pan, Tilt, Zoom and the like: 1 = 1°. Everything else: 1 = 1 % of the channel. |
 
-The ring shows where the attribute stands. The bottom line shows the set (`1/2`) and grandMA3's Align mode when one is on.
+The ring shows where the attribute stands. The bottom line shows the page (`1/2`) and grandMA3's Align mode when one is on. The name is the short one grandMA3 uses on its own encoders: `G1`, `G2 <>`, `Anim1`.
 
-With three Encoder dials you get sets of three attributes; with four, sets of four.
+With three Encoder dials you get pages of three attributes; with four, pages of four.
+
+### Attributes with several functions
+
+Many attributes hold more than one function on the same channel. On a typical moving head, Gobo 1 is not only "pick a gobo" but also Wheel Shake, Wheel Spin, Wheel Audio and Wheel Random — the list grandMA3 shows beside each encoder.
+
+- The tile shows which function the dial is on: `G1` with `3/5` beside it, and the function's name underneath (`Wheel Spin`).
+- **Press the dial** for the next function. It goes round, back to the first.
+- Pressing changes nothing on stage. The value moves when you turn. Until then the ring is empty.
+- Inside a function, the ring and the value cover that function alone: a full ring is the whole of Wheel Spin, not the whole channel.
+- On a wheel with fixed positions — gobos, colours — one click is one position, and the tile names it (`gobo 1 3`). Hold in and turn to go between positions.
+- A new selection of fixtures puts every dial back on the function its value stands in.
+
+Which functions exist comes from the fixture type in your show, so the list is the same as in grandMA3. Attributes whose functions depend on another channel (a gobo rotation that is index or spin depending on a mode channel) cannot be chosen this way yet; those dials work on the whole channel, as before.
 
 ## Fader
 

@@ -42,7 +42,7 @@ Slots are numbered in reading order: the first Slot key on the deck shows the fi
 | A macro | Runs it |
 | An executor | What its key is set to in grandMA3 (Go+, Flash, Toggle, Temp …) |
 | A Quickey | Presses it, and releases it when you let go |
-| A feature group | Selects it, and the Encoder dials follow |
+| A feature group | Selects it, and the Encoder dials follow. Press again for the next page of attributes |
 
 | Setting | What it does |
 | --- | --- |
@@ -73,7 +73,7 @@ Sources are the same as for the [Page Wheel](Dials#page-wheel): `Features`, `Gro
 
 One key for a feature group or a fixture group.
 
-**Type: Feature group** — Dimmer, Position, Gobo, Color, Beam, Focus, Control, Shapers, Video. Press selects the feature group in grandMA3, and the Encoder dials show its attributes. The key is amber on the selected group, and dimmed when the selected fixtures do not have that group.
+**Type: Feature group** — Dimmer, Position, Gobo, Color, Beam, Focus, Control, Shapers, Video. Press selects the feature group in grandMA3, and the Encoder dials show its attributes. The key is amber on the selected group, and dimmed when the selected fixtures do not have that group. When the group has more attributes than you have dials, the key shows the page (`1/2`), and pressing it again goes to the next page — as on the console.
 
 **Type: Fixture group** — picked from a list of the groups in the show. Press selects the group. The key shows the group's name and colour.
 
