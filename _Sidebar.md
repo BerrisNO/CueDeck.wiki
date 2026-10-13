@@ -9,6 +9,9 @@
 - [Which guide?](Guides)
 - [Stream Deck +](Guide-Stream-Deck-Plus)
 - [15 keys](Guide-15-keys)
+- [XL](Guide-XL)
+- [Neo](Guide-Neo)
+- [Mini](Guide-Mini)
 
 **Reference**
 - [Keys](Keys)

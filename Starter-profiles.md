@@ -1,6 +1,6 @@
-Two ready-made profiles come with the download. Nothing in them is tied to a particular show: they show whatever is in the show that is open in grandMA3.
+Five ready-made profiles come with the download, one per Stream Deck model. Nothing in them is tied to a particular show: they show whatever is in the show that is open in grandMA3.
 
-**Importing:** double-click the profile for your Stream Deck (`Profiles/CueDeck Plus.streamDeckProfile` or `Profiles/CueDeck 15.streamDeckProfile`). It is added as a **new** profile; your own profiles are not changed.
+**Importing:** double-click the profile for your Stream Deck in the `Profiles` folder — CueDeck Plus, 15, XL, Neo or Mini. It is added as a **new** profile; your own profiles are not changed.
 
 ## CueDeck Plus (Stream Deck +)
 
@@ -42,6 +42,24 @@ One page. The top row picks what the ten keys below show. The last key in the ro
 
 <img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-15.png" width="800" alt="The 15-key profile in four modes">
 
+## CueDeck XL (32 keys)
+
+Two pages: three rows of executors with a row of shortcuts, and a mode row with 23 keys that follow it. Not tried on a real deck yet. → [Guide](Guide-XL)
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-xl-playbacks.png" width="799" alt="The Playbacks page of the XL profile">
+
+## CueDeck Neo (8 keys)
+
+Five pages of eight; the touch points turn the page. Not tried on a real deck yet. → [Guide](Guide-Neo)
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-neo.png" width="864" alt="The five pages of the Neo profile">
+
+## CueDeck Mini (6 keys)
+
+One page: a mode key that steps through eight sources, four keys that follow it, and the Connection key. Not tried on a real deck yet. → [Guide](Guide-Mini)
+
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/profile-mini.png" width="524" alt="The Mini profile in four modes">
+
 ## Starting on other numbers
 
 The numbers above are only where the profiles start. Each start number is written in **one** place:
@@ -51,6 +69,8 @@ The numbers above are only where the profiles start. Each start number is writte
 | 15 keys | The settings of a key in the top row: `Playbacks = Page *.201`, `Sequences = Sequence 1` … |
 | Stream Deck +, pages with a Page Wheel on dial 4 | The same line, in the settings of dial 4. |
 | Stream Deck +, Playbacks | The first key of each row (`Page 1.101`, `Page 1.201`), and the target of each fader dial. |
+| XL and Neo | The first key of a row or page (`Page *.301`, `Sequence 1`), or the mode keys on the pool pages. |
+| Mini | The lines in the settings of the mode key. |
 
 <img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/slot-range.png" width="719" alt="Start a range on the first Slot key, and the keys after it count on">
 

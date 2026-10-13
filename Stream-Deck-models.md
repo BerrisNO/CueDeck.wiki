@@ -7,7 +7,7 @@ Not every Stream Deck can show or do everything. The keys differ in size, and on
 | Key size | 120 px | 96 px | 72–80 px |
 | Keys | Everything | Everything | Fewer lines, larger text |
 | Dials and touch strip | Yes | No | No |
-| Starter profile in the download | CueDeck Plus | No | CueDeck 15 |
+| Starter profile in the download | CueDeck Plus | CueDeck XL, CueDeck Neo | CueDeck 15, CueDeck Mini |
 
 ## What needs a Stream Deck +
 
@@ -31,4 +31,4 @@ The text follows the model by itself. To force one drawing for all your decks, o
 
 ## What has been tried
 
-CueDeck is developed on a **Stream Deck +** and a **Stream Deck Module 15**. The other models run the same code, but have not been tried. If you use one and something looks wrong, [open an issue](https://github.com/BerrisNO/CueDeck/issues) with a photo.
+CueDeck is developed on a **Stream Deck +** and a **Stream Deck Module 15**. The other models run the same code, but have not been tried — that goes for the XL, Neo and Mini starter profiles too. If you use one and something looks wrong, [open an issue](https://github.com/BerrisNO/CueDeck/issues) with a photo.

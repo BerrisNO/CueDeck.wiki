@@ -4,7 +4,11 @@ Pick the guide for your Stream Deck. Each one starts from the starter profile fo
 | --- | --- | --- |
 | Stream Deck + | **[Stream Deck +](Guide-Stream-Deck-Plus)** | Programming: encoders, faders with their cue lists, cue pickers |
 | 15 keys, Module 15 | **[15 keys](Guide-15-keys)** | Playback and pools on one page |
-| XL, Neo, Mini | Being written | Starter profiles for these are on the way |
+| XL | **[XL](Guide-XL)** | A playback wing on one page, pools on the other |
+| Neo | **[Neo](Guide-Neo)** | A small show deck: five pages of eight |
+| Mini | **[Mini](Guide-Mini)** | One key picks what four others show |
+
+The XL, Neo and Mini profiles have not been tried on real decks yet. CueDeck itself is developed on a Stream Deck + and a Stream Deck Module 15.
 
 ## No dials? What CueDeck does on keys alone
 

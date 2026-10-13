@@ -153,10 +153,13 @@ An executor from the list of X-keys that hold something (191–198 and 291–298
 
 Sends any grandMA3 command.
 
+<img src="https://raw.githubusercontent.com/BerrisNO/CueDeck/main/docs/images/wiki/command-keys.png" width="754" alt="Six Command keys that draw themselves: Go minus, Go plus, Clear, Oops, Highlight, Blind">
+
 | Setting | Example |
 | --- | --- |
 | On press | `Macro 640`, `Go+ Sequence 115`, `Blind` |
 | On release | Optional — sent when the key is released. |
+| Name | Write a name and the key draws itself like the other CueDeck keys. Empty = the title and picture you set in Stream Deck. |
 
 ## MAtricks Look
 
