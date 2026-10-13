@@ -31,4 +31,4 @@ The text follows the model by itself. To force one drawing for all your decks, o
 
 ## What has been tried
 
-CueDeck is developed on a **Stream Deck +** and a **Stream Deck Module 15**. The other models run the same code, but have not been tried — that goes for the XL, Neo and Mini starter profiles too. If you use one and something looks wrong, [open an issue](https://github.com/BerrisNO/CueDeck/issues) with a photo.
+CueDeck is developed on Windows, on a **Stream Deck +** and a **Stream Deck Module 15**. The other models run the same code, but have not been tried — that goes for the XL, Neo and Mini starter profiles too, and for macOS. If you use one and something looks wrong, [open an issue](https://github.com/BerrisNO/CueDeck/issues) with a photo.

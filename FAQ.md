@@ -7,7 +7,7 @@ Any model shows the keys. The dials — encoders, faders with cue lists, the cue
 grandMA3 2.5 or newer: onPC on Windows or macOS, or a console. CueDeck is developed against grandMA3 onPC 2.5.
 
 **Does the Stream Deck computer have to run Windows?**
-Yes, for now. The grandMA3 it controls can be anywhere on the same network — another computer, a Mac, or a console.
+No. CueDeck is made for Windows 10 or newer and macOS 13 or newer. It is developed on Windows, and on macOS it has not been tried yet: if something is off, [open an issue](https://github.com/BerrisNO/CueDeck/issues). The grandMA3 it controls can be anywhere on the same network — another computer, a Mac, or a console.
 
 **Do I need OSC, MIDI or a fixed IP address?**
 No. A small plugin inside grandMA3 answers the Stream Deck directly, and the two find each other by themselves.
