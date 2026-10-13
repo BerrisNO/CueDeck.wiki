@@ -5,6 +5,11 @@
 - [Stream Deck models](Stream-Deck-models)
 - [Starter profiles](Starter-profiles)
 
+**Guides**
+- [Which guide?](Guides)
+- [Stream Deck +](Guide-Stream-Deck-Plus)
+- [15 keys](Guide-15-keys)
+
 **Reference**
 - [Keys](Keys)
 - [Dials](Dials)

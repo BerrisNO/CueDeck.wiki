@@ -7,6 +7,7 @@ CueDeck puts **grandMA3** on an Elgato **Stream Deck** — and the keys show you
 1. **[Installation](Installation)** — the two plugins, autostart, network, updating.
 2. **[Stream Deck models](Stream-Deck-models)** — what your model can show and do. Read this before you buy.
 3. **[Starter profiles](Starter-profiles)** — the two ready-made profiles, and how to make them start on your numbers.
+4. **[Guides](Guides)** — how to work with it, one guide per Stream Deck model.
 
 ## The keys
 
