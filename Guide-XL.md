@@ -1,6 +1,6 @@
 Thirty-two keys: a playback wing on one page, and the show's pools on the other. This guide follows the **CueDeck XL** starter profile — [import it first](Starter-profiles).
 
-> This profile has not been tried on a real Stream Deck XL yet. If something is off, [open an issue](https://github.com/BerrisNO/CueDeck/issues) — a photo helps.
+> CueDeck itself has been tried on a real Stream Deck XL by a tester, with keys set up by hand, and it worked. This starter profile has not been tried on one yet. If something is off, [open an issue](https://github.com/BerrisNO/CueDeck/issues) — a photo helps.
 
 ## 1. Playbacks
 

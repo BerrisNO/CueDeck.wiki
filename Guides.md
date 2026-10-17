@@ -8,7 +8,7 @@ Pick the guide for your Stream Deck. Each one starts from the starter profile fo
 | Neo | **[Neo](Guide-Neo)** | A small show deck: five pages of eight |
 | Mini | **[Mini](Guide-Mini)** | One key picks what four others show |
 
-The XL, Neo and Mini profiles have not been tried on real decks yet. CueDeck itself is developed on a Stream Deck + and a Stream Deck Module 15.
+The XL, Neo and Mini profiles have not been tried on real decks yet. CueDeck itself is developed on a Stream Deck + and a Stream Deck Module 15, and a tester has run it on a Stream Deck XL.
 
 ## No dials? What CueDeck does on keys alone
 
