@@ -1,4 +1,4 @@
-## Before you buy
+## Before you start
 
 **Which Stream Deck do I need?**
 Any model shows the keys. The dials — encoders, faders with cue lists, the cue picker — need a **Stream Deck +**. Small keys show a simplified executor. The whole picture is in [Stream Deck models](Stream-Deck-models).
@@ -111,10 +111,10 @@ Yes. The grandMA3 plugin is stored in the show file.
 **Can I use several Stream Decks at once?**
 Yes. Each deck has its own Slot keys and its own mode.
 
-## Buying and support
+## Download and support
 
-**Where is the download for the plugin?**
-Not in this repository — CueDeck is a paid download. This repository holds the documentation.
+**Where is the download? What does it cost?**
+CueDeck is free and open source (MIT). Download it from the [latest release](https://github.com/BerrisNO/CueDeck/releases/latest): the installer for Windows, or the zip for macOS and consoles. The source is in [the repository](https://github.com/BerrisNO/CueDeck).
 
 **I found a bug, or I miss something.**
 [Open an issue](https://github.com/BerrisNO/CueDeck/issues). Say which Stream Deck, which Stream Deck software version, which grandMA3 version, onPC or console, and what the Connection key says.
